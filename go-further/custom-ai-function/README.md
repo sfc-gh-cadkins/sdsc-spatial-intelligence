@@ -46,7 +46,7 @@ The function wraps `AI_COMPLETE` with:
    `SHOW CORTEX BASE MODELS IN SCHEMA SNOWFLAKE.MODELS;`.
 4. **Names.** The script uses `SDSC_WORKSHOP` and `SDSC_WORKSHOP_WH`, the same
    as the labs. If you used other names, find-and-replace them.
-5. **Data.** Step 3 reads the free *Snowflake Public Data (Free)* Marketplace
+5. **Data.** Step 3 reads the free *Snowflake Curated Data (Free)* Marketplace
    listing. Click **Get** on it first. You don't need to build the pipeline.
 
 ## Run it

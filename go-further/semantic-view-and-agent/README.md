@@ -177,7 +177,7 @@ is about $99K, because Brooklyn has far more claims.
 | A colleague can't see or use the agent | Missing grants for their role | Use step 5 of the SQL file |
 | `Object ... already exists` or you replaced something you wanted | Name conflict | Rename before running (see Before you start, item 6) |
 | The YAML won't validate after you edited it | YAML indentation, or a renamed database | Indent with spaces, not tabs. Check `base_table.database`. Validate by adding `, TRUE` after the closing `$$` |
-| You renamed the listing database | The views in `04_build_the_pipeline.sql` reference `SNOWFLAKE_PUBLIC_DATA_FREE` | Fix and re-run that file. Nothing in this folder names the listing database |
+| You renamed the listing database | The views in `04_build_the_pipeline.sql` reference `SNOWFLAKE_CURATED_DATA_FREE` | Fix and re-run that file. Nothing in this folder names the listing database |
 | Numbers differ from the expected values | Underlying public data was refreshed | Compare with [`../../labs/EXPECTED_RESULTS.md`](../../labs/EXPECTED_RESULTS.md). Small drift is fine |
 
 ## No AI features?

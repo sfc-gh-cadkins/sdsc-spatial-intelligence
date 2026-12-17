@@ -1,7 +1,7 @@
 # Expected results
 
-Snapshot captured **October 2026** against *Snowflake Public Data (Free)*
-(`SNOWFLAKE_PUBLIC_DATA_FREE.PUBLIC_DATA_FREE`). The free listing is refreshed
+Snapshot captured **October 2026** against *Snowflake Curated Data (Free)*
+(`SNOWFLAKE_CURATED_DATA_FREE.PUBLIC_DATA_FREE`). The free listing is refreshed
 by the provider, so later runs can drift by a handful of records. A difference
 of a few rows is expected; a difference of thousands means a filter changed.
 

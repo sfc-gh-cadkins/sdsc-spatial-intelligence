@@ -37,8 +37,8 @@ trials disable them until a payment method is added.
 
 ## Step 1 (required): Get the free data
 
-In Snowsight, open **Marketplace**, find **Snowflake Public Data (Free)**, and
-click **Get**. It imports as a share named `SNOWFLAKE_PUBLIC_DATA_FREE`, with
+In Snowsight, open **Marketplace**, find **Snowflake Curated Data (Free)**, and
+click **Get**. It imports as a share named `SNOWFLAKE_CURATED_DATA_FREE`, with
 FEMA's public NFIP claims and county and ZIP code boundaries. Nothing to load.
 
 ## Step 2 (required): Warehouse and readiness check
@@ -151,7 +151,7 @@ GRANT SELECT ON SEMANTIC VIEW SDSC_WORKSHOP.SEMANTIC.SDSC_INSURANCE TO ROLE SDSC
 GRANT USAGE ON AGENT SDSC_WORKSHOP.SEMANTIC.SDSC_FLOOD_RISK_AGENT TO ROLE SDSC_VIEWER;
 GRANT USAGE ON WAREHOUSE SDSC_WORKSHOP_WH TO ROLE SDSC_VIEWER;
 -- The views read a Marketplace share, so the role also needs:
-GRANT IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE_PUBLIC_DATA_FREE TO ROLE SDSC_VIEWER;
+GRANT IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE_CURATED_DATA_FREE TO ROLE SDSC_VIEWER;
 
 -- If you added the CARTO MCP connector:
 GRANT USAGE ON SCHEMA SDSC_WORKSHOP.PUBLIC TO ROLE SDSC_VIEWER;

@@ -4,12 +4,12 @@
 
 | Data | Where it comes from | Object in your account |
 |---|---|---|
-| NFIP redacted flood claims | FEMA OpenFEMA, republished by Snowflake Public Data Products | `SNOWFLAKE_PUBLIC_DATA_FREE.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX` |
-| County names / IDs | Snowflake Public Data geography tables | `...PUBLIC_DATA_FREE.GEOGRAPHY_INDEX` |
-| County boundaries (WKT) | Snowflake Public Data geography tables | `...PUBLIC_DATA_FREE.GEOGRAPHY_CHARACTERISTICS` (`relationship_type = 'coordinates_wkt'`) |
-| The lab: claims and ZIP boundaries | FEMA NFIP claims and ZIP code boundaries, Snowflake Public Data (Free) listing | See listing terms |
+| NFIP redacted flood claims | FEMA OpenFEMA, republished by Snowflake Public Data Products | `SNOWFLAKE_CURATED_DATA_FREE.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX` |
+| County names / IDs | Snowflake Curated Data geography tables | `...PUBLIC_DATA_FREE.GEOGRAPHY_INDEX` |
+| County boundaries (WKT) | Snowflake Curated Data geography tables | `...PUBLIC_DATA_FREE.GEOGRAPHY_CHARACTERISTICS` (`relationship_type = 'coordinates_wkt'`) |
+| The lab: claims and ZIP boundaries | FEMA NFIP claims and ZIP code boundaries, Snowflake Curated Data (Free) listing | See listing terms |
 
-Marketplace listing: **Snowflake Public Data (Free)** —
+Marketplace listing: **Snowflake Curated Data (Free)** —
 <https://app.snowflake.com/marketplace/listing/GZTSZ290BV255>.
 The listing describes a refresh lag. This repo **does not copy or redistribute** any provider data. Every lab queries the shared listing in your own account.
 

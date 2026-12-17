@@ -12,7 +12,7 @@
 -- script into a Python file, the other into a notebook with visuals.
 --
 -- Data: real FEMA NFIP claims plus real ZIP and county boundaries, all from
--- the free "Snowflake Public Data (Free)" Marketplace listing.
+-- the free "Snowflake Curated Data (Free)" Marketplace listing.
 --
 -- Privacy note: FEMA rounds public claim coordinates, so we count claims by
 -- the ZIP or county FEMA assigns. We never place an individual claim on a map.
@@ -25,7 +25,7 @@ USE WAREHOUSE SDSC_WORKSHOP_WH;
 -- query time in Query History. (Needs SDSC_WORKSHOP_WH_LARGE from 00.)
 -- USE WAREHOUSE SDSC_WORKSHOP_WH_LARGE;
 
-SET listing_db = 'SNOWFLAKE_PUBLIC_DATA_FREE';   -- <-- change if you renamed it
+SET listing_db = 'SNOWFLAKE_CURATED_DATA_FREE';   -- <-- change if you renamed it
 SET claims_tbl = $listing_db || '.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX';
 SET geo_chars  = $listing_db || '.PUBLIC_DATA_FREE.GEOGRAPHY_CHARACTERISTICS';
 SET geo_index  = $listing_db || '.PUBLIC_DATA_FREE.GEOGRAPHY_INDEX';

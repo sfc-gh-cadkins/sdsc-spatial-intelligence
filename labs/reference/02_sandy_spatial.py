@@ -18,7 +18,7 @@ session = get_active_session()
 session.use_warehouse("SDSC_WORKSHOP_WH")
 # session.use_warehouse("SDSC_WORKSHOP_WH_LARGE")   # <-- scaling: 16x compute, one line
 
-LISTING_DB = "SNOWFLAKE_PUBLIC_DATA_FREE"   # <-- change if you renamed it
+LISTING_DB = "SNOWFLAKE_CURATED_DATA_FREE"   # <-- change if you renamed it
 CLAIMS_TBL = f"{LISTING_DB}.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX"
 GEO_CHARS = f"{LISTING_DB}.PUBLIC_DATA_FREE.GEOGRAPHY_CHARACTERISTICS"
 GEO_INDEX = f"{LISTING_DB}.PUBLIC_DATA_FREE.GEOGRAPHY_INDEX"

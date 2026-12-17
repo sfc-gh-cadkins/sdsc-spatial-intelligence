@@ -91,7 +91,7 @@ SELECT SDSC_WORKSHOP.SEMANTIC.FLOOD_RISK_CLASSIFIER('VE', 'Single family', -2, 1
 WITH sandy_claims AS (
     SELECT county_geo_id, current_flood_zone, building_type,
            elevation_difference, flood_water_depth, building_damage_amount
-    FROM SNOWFLAKE_PUBLIC_DATA_FREE.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX
+    FROM SNOWFLAKE_CURATED_DATA_FREE.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX
     WHERE flood_event = 'Hurricane Sandy'
     LIMIT 10
 ),

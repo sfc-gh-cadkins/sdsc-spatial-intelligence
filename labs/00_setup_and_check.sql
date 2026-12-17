@@ -4,15 +4,15 @@
 -- Question: Is my account ready for the three workshop exercises?
 --
 -- Before running this file:
---   1. Get "Snowflake Public Data (Free)" from Snowflake Marketplace:
+--   1. Get "Snowflake Curated Data (Free)" from Snowflake Marketplace:
 --      https://app.snowflake.com/marketplace/listing/GZTSZ290BV255
 --   2. If you named the installed database something other than
---      SNOWFLAKE_PUBLIC_DATA_FREE, change the value on the SET line below.
+--      SNOWFLAKE_CURATED_DATA_FREE, change the value on the SET line below.
 --
 -- This file creates ONE small warehouse. It does not create tables.
 -- =============================================================================
 
-SET listing_db = 'SNOWFLAKE_PUBLIC_DATA_FREE';   -- <-- change if you renamed it
+SET listing_db = 'SNOWFLAKE_CURATED_DATA_FREE';   -- <-- change if you renamed it
 
 -- One X-Small warehouse that suspends after 60 seconds idle.
 CREATE WAREHOUSE IF NOT EXISTS SDSC_WORKSHOP_WH

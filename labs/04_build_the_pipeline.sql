@@ -12,7 +12,7 @@
 -- (such as CARTO) or an AI agent reads.
 --
 -- Runs on a trial account. Creates one database, SDSC_WORKSHOP.
--- If you renamed the listing database, replace SNOWFLAKE_PUBLIC_DATA_FREE
+-- If you renamed the listing database, replace SNOWFLAKE_CURATED_DATA_FREE
 -- below (views can't read session variables).
 -- =============================================================================
 
@@ -24,10 +24,10 @@ CREATE SCHEMA IF NOT EXISTS SDSC_WORKSHOP.ANALYTICS;
 
 -- Layer 1: the same filter you used in the labs, as a view.
 CREATE OR REPLACE VIEW SDSC_WORKSHOP.RAW.NFIP_CLAIMS_SANDY_NYNJ
-  COMMENT = 'Hurricane Sandy NFIP claims, NY and NJ, from Snowflake Public Data (Free).'
+  COMMENT = 'Hurricane Sandy NFIP claims, NY and NJ, from Snowflake Curated Data (Free).'
 AS
 SELECT *
-FROM SNOWFLAKE_PUBLIC_DATA_FREE.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX
+FROM SNOWFLAKE_CURATED_DATA_FREE.PUBLIC_DATA_FREE.FEMA_NATIONAL_FLOOD_INSURANCE_PROGRAM_CLAIM_INDEX
 WHERE flood_event = 'Hurricane Sandy'
   AND state_geo_id IN ('geoId/36', 'geoId/34');
 
@@ -37,7 +37,7 @@ CREATE OR REPLACE VIEW SDSC_WORKSHOP.ANALYTICS.SANDY_COUNTY_CLAIMS
 AS
 WITH counties AS (
   SELECT geo_id, geo_name
-  FROM SNOWFLAKE_PUBLIC_DATA_FREE.PUBLIC_DATA_FREE.GEOGRAPHY_INDEX
+  FROM SNOWFLAKE_CURATED_DATA_FREE.PUBLIC_DATA_FREE.GEOGRAPHY_INDEX
   WHERE level = 'County'
     AND (STARTSWITH(geo_id, 'geoId/36') OR STARTSWITH(geo_id, 'geoId/34'))
 ),
@@ -53,7 +53,7 @@ claims AS (
 ),
 shapes AS (
   SELECT geo_id, TRY_TO_GEOGRAPHY(value) AS boundary
-  FROM SNOWFLAKE_PUBLIC_DATA_FREE.PUBLIC_DATA_FREE.GEOGRAPHY_CHARACTERISTICS
+  FROM SNOWFLAKE_CURATED_DATA_FREE.PUBLIC_DATA_FREE.GEOGRAPHY_CHARACTERISTICS
   WHERE relationship_type = 'coordinates_wkt'
     AND geo_id IN (SELECT geo_id FROM counties)
   QUALIFY ROW_NUMBER() OVER (PARTITION BY geo_id ORDER BY relationship_start_date DESC NULLS LAST) = 1

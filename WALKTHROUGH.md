@@ -35,9 +35,9 @@ Compare every result with [`labs/EXPECTED_RESULTS.md`](labs/EXPECTED_RESULTS.md)
 
 1. Create a free trial at <https://signup.snowflake.com/>. No credit card
    needed.
-2. Get the free data: open **Snowflake Public Data (Free)** at
+2. Get the free data: open **Snowflake Curated Data (Free)** at
    <https://app.snowflake.com/marketplace/listing/GZTSZ290BV255> and click
-   **Get**. Keep the default database name, `SNOWFLAKE_PUBLIC_DATA_FREE`.
+   **Get**. Keep the default database name, `SNOWFLAKE_CURATED_DATA_FREE`.
 3. Load the workshop files into a Workspace straight from GitHub. This is
    how we run it on screen.
    1. In Snowsight, go to **Projects > Workspaces**, create a SQL file, and
@@ -79,7 +79,7 @@ X-Small warehouse, `SDSC_WORKSHOP_WH`, that suspends after 60 seconds idle.
    weather and address data from many providers.
 3. Search for `Snowflake Public Data` and open **Snowflake Public Data
    (Free)**. Note that it's free, instantly accessible, and installed as
-   `SNOWFLAKE_PUBLIC_DATA_FREE`.
+   `SNOWFLAKE_CURATED_DATA_FREE`.
 
 **Why it matters:** the provider shares the data live. It appears as a
 database in your account, with nothing copied and no pipeline to maintain.
@@ -94,7 +94,7 @@ The two kinds of table the labs use:
 
 ## 2. Catalog: what the data looks like
 
-1. Go to **Horizon Catalog > Catalog > SNOWFLAKE_PUBLIC_DATA_FREE >
+1. Go to **Horizon Catalog > Catalog > SNOWFLAKE_CURATED_DATA_FREE >
    PUBLIC_DATA_FREE > GEOGRAPHY_CHARACTERISTICS > Data Preview**.
 2. Find rows where `RELATIONSHIP_TYPE = coordinates_wkt`.
 
@@ -224,7 +224,7 @@ The file creates the database `SDSC_WORKSHOP` with two views over the
 Marketplace share:
 
 ```
-Marketplace share   SNOWFLAKE_PUBLIC_DATA_FREE          FEMA claims and boundaries
+Marketplace share   SNOWFLAKE_CURATED_DATA_FREE          FEMA claims and boundaries
   filter            RAW.NFIP_CLAIMS_SANDY_NYNJ          132,388 Sandy claims, NY and NJ
   aggregate + geo   ANALYTICS.SANDY_COUNTY_CLAIMS       83 counties, with boundaries
   consumers         a map tool, an AI agent, a dashboard

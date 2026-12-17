@@ -47,7 +47,7 @@ workshop in order: what to click, what to run, and what you should see.
    No permission to create an integration? Create a SQL file in Workspaces
    instead, and paste and run each file in order.
 
-4. **Get the free data:** open *Snowflake Public Data (Free)* at
+4. **Get the free data:** open *Snowflake Curated Data (Free)* at
    <https://app.snowflake.com/marketplace/listing/GZTSZ290BV255> and click **Get**.
 
 Run the files in order. The Python and notebook versions of the lab are covered in the walkthrough:
